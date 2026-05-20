@@ -1,0 +1,76 @@
+2026-05-14 10:27:24,175 - utils.face_recognition.encode - INFO - Saved face encoding for user 1 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\1_encoding.npy
+2026-05-14 10:27:24,189 - __main__ - INFO - Registered new user: akash patial
+2026-05-14 10:27:41,907 - __main__ - INFO - Loaded encodings for 1 users.
+2026-05-14 10:27:59,136 - __main__ - INFO - Marked attendance for akash patial
+2026-05-14 18:51:24,592 - utils.face_recognition.encode - INFO - Saved face encoding for user 2 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\2_encoding.npy
+2026-05-14 18:51:24,596 - __main__ - INFO - Registered new user: atul
+2026-05-14 18:51:31,614 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-14 18:51:38,107 - __main__ - INFO - Marked attendance for atul
+2026-05-14 19:19:52,958 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-14 19:19:55,509 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:09:16,497 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:09:23,408 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:12:50,609 - utils.face_recognition.encode - INFO - Saved face encoding for user 3 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\3_encoding.npy
+2026-05-15 09:12:50,626 - __main__ - INFO - Registered new user: vishal 
+2026-05-15 09:12:57,144 - __main__ - INFO - Loaded encodings for 3 users.
+2026-05-15 09:13:16,065 - __main__ - INFO - Marked attendance for vishal 
+2026-05-15 09:13:21,751 - __main__ - INFO - Marked attendance for atul
+2026-05-15 09:21:41,511 - __main__ - INFO - Loaded encodings for 0 users.
+2026-05-15 09:21:46,796 - __main__ - INFO - Loaded encodings for 0 users.
+2026-05-15 09:24:21,123 - utils.face_recognition.encode - INFO - Saved face encoding for user 1 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\1_encoding.npy
+2026-05-15 09:24:21,178 - __main__ - INFO - Registered new user: Atul with profile pic.
+2026-05-15 09:26:13,206 - utils.face_recognition.encode - INFO - Saved face encoding for user 2 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\2_encoding.npy
+2026-05-15 09:26:13,246 - __main__ - INFO - Registered new user: Vishal with profile pic.
+2026-05-15 09:27:03,745 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:27:21,461 - __main__ - INFO - Marked attendance for Atul
+2026-05-15 09:27:29,958 - __main__ - INFO - Marked attendance for Vishal
+2026-05-15 09:28:30,064 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:32:37,494 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:32:45,060 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:36:35,423 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:36:46,615 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:37:23,891 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:37:29,216 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:42:35,394 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:42:40,811 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:44:06,592 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:47:29,840 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 09:47:35,105 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 10:01:51,758 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 10:02:51,208 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 10:02:56,990 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 10:52:41,828 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 10:52:47,187 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 11:17:19,226 - __main__ - INFO - Loaded encodings for 2 users.
+2026-05-15 11:19:45,564 - utils.face_recognition.encode - INFO - Saved face encoding for user 3 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\3_encoding.npy
+2026-05-15 11:19:45,601 - __main__ - INFO - Registered new user: Abhay with profile pic.
+2026-05-15 11:19:45,648 - __main__ - INFO - Loaded encodings for 3 users.
+2026-05-15 11:19:52,824 - __main__ - INFO - Loaded encodings for 3 users.
+2026-05-15 11:19:55,204 - __main__ - INFO - Marked attendance for Abhay
+2026-05-15 12:48:40,375 - __main__ - INFO - Loaded encodings for 3 users.
+2026-05-15 12:48:42,603 - __main__ - INFO - Loaded encodings for 3 users.
+2026-05-15 12:57:25,532 - utils.face_recognition.encode - INFO - Saved face encoding for user 4 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\4_encoding.npy
+2026-05-15 12:57:25,553 - __main__ - INFO - Registered new user: Akash with profile pic.
+2026-05-15 12:57:25,605 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 12:57:33,722 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 12:57:42,987 - __main__ - INFO - Marked attendance for Akash
+2026-05-15 13:26:22,420 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 13:26:28,238 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 13:26:35,987 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 13:26:42,553 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-15 13:26:48,991 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-17 18:04:02,434 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-17 18:04:05,013 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-17 18:43:10,230 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-17 18:43:12,563 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-18 10:58:46,155 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-18 10:58:48,466 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-18 11:04:27,347 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-18 11:04:31,828 - __main__ - INFO - Marked attendance for Atul
+2026-05-18 15:13:17,964 - __main__ - INFO - Loaded encodings for 4 users.
+2026-05-18 15:13:24,157 - __main__ - INFO - Marked attendance for Akash
+2026-05-18 15:39:31,373 - utils.face_recognition.encode - INFO - Saved face encoding for user 5 to C:\Users\itsme\OneDrive\Desktop\Project\models\encodings\5_encoding.npy
+2026-05-18 15:39:31,415 - __main__ - INFO - Registered new user: Arnya with profile pic.
+2026-05-18 15:39:31,477 - __main__ - INFO - Loaded encodings for 5 users.
+2026-05-18 15:39:38,649 - __main__ - INFO - Loaded encodings for 5 users.
+2026-05-18 15:39:43,102 - __main__ - INFO - Marked attendance for Arnya
